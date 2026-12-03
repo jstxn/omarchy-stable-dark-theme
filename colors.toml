@@ -1,0 +1,42 @@
+# Stable Dark
+# From the Stable UI color roles, Night column, with the ground lifted
+# from Night toward forest green and the surfaces moved with it.
+# Saddle window borders, Oat highlights. Linen text, Oat for bright.
+# Status colors (Succeeded, Running, Needs approval, Failed, Queued) map
+# onto green, blue, yellow, red, dark_foreground. Cyan, magenta, orange and
+# the bright row are derived to match.
+
+mode = "dark"
+
+accent = "#FCF3E7"                   # Oat (highlights; Saddle is too dim for text on Night)
+selection = "#2D412A"                # Selection
+muted = "#768575"                    # comments and line numbers
+
+background = "#192717"               # Forest: Night lifted and shifted toward forest green
+dark_background = "#142013"
+darker_background = "#0F190E"
+lighter_background = "#21321F"       # Panel
+
+foreground = "#F1E6D3"               # Linen
+dark_foreground = "#A3AA95"          # Queued / secondary text
+light_foreground = "#D3D6C3"
+bright_foreground = "#FCF3E7"        # Oat
+
+red = "#F08F78"                      # Failed
+yellow = "#E3B45C"                   # Needs approval
+orange = "#DE8F5C"                   # Saddle, lifted for dark
+green = "#9FCB7E"                    # Succeeded
+cyan = "#8CC4B7"
+blue = "#8DB9E0"                     # Running
+magenta = "#D09BBF"
+brown = "#C27C4A"
+
+bright_red = "#F6A895"
+bright_yellow = "#EEC67E"
+bright_green = "#B9D59B"             # Clover
+bright_cyan = "#A5D3C8"
+bright_blue = "#A8CAE9"
+bright_magenta = "#DDB2CF"
+
+hyprland_active_border = "rgb(9C5326)"     # Saddle, 3.1:1 on Night
+hyprland_inactive_border = "rgb(30432E)"   # Line
